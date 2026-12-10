@@ -1,0 +1,35 @@
+<section id="services" class="section">
+  <p class="eyebrow">Selected work</p>
+  <h2>Stories told through photographs</h2>
+
+  <div class="service-grid">
+    <article class="service-card">
+      <img src="images/family-1.jpg" alt="Family gathering outdoors">
+      <h3>Event and Family Photography</h3>
+      <p>
+        Our event and family photography services capture the unforgettable
+        moments of life’s milestones, focusing on the connections and emotions
+        that make each event unique.
+      </p>
+    </article>
+
+    <article class="service-card">
+      <img src="images/wedding-1.jpg" alt="Wedding couple during their ceremony">
+      <h3>Engagements and Weddings</h3>
+      <p>
+        We capture the magic of your special moments, from the excitement of
+        your proposal to the joy of your wedding day, with an emphasis on
+        authenticity and emotion.
+      </p>
+    </article>
+
+    <article class="service-card">
+      <img src="images/landscape-1.jpg" alt="Landscape photographed outdoors">
+      <h3>Landscape and Wildlife</h3>
+      <p>
+        We capture the beauty of nature, from dramatic vistas to intimate
+        wildlife moments, with a keen eye for detail.
+      </p>
+    </article>
+  </div>
+</section>
