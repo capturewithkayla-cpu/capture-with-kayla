@@ -1,0 +1,177 @@
+:root {
+  --ink: #2d2926;
+  --muted: #756d67;
+  --cream: #f7f3ee;
+  --sand: #e6ddd3;
+  --white: #ffffff;
+  --accent: #9a6f52;
+  --max-width: 1180px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--cream);
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.7;
+}
+
+img {
+  width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+}
+
+.hero {
+  min-height: 720px;
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  gap: 48px;
+  max-width: var(--max-width);
+  margin: auto;
+  padding: 80px 28px;
+}
+
+.hero-text {
+  max-width: 540px;
+}
+
+.hero > img {
+  height: 620px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.eyebrow {
+  color: var(--accent);
+  font-family: Arial, sans-serif;
+  font-size: 0.75rem;
+  font-weight: bold;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.15;
+  font-weight: normal;
+}
+
+h1 {
+  font-size: clamp(3rem, 7vw, 6.5rem);
+  margin: 16px 0 24px;
+}
+
+h2 {
+  font-size: clamp(2.2rem, 4vw, 4rem);
+  margin: 12px 0 32px;
+}
+
+h3 {
+  font-size: 1.5rem;
+}
+
+.button {
+  display: inline-block;
+  margin: 18px 10px 0 0;
+  padding: 12px 20px;
+  color: var(--white);
+  background: var(--accent);
+  font-family: Arial, sans-serif;
+  font-size: 0.85rem;
+  text-decoration: none;
+}
+
+.button-light {
+  color: var(--ink);
+  background: transparent;
+  border: 1px solid var(--ink);
+}
+
+.section {
+  max-width: var(--max-width);
+  margin: auto;
+  padding: 100px 28px;
+}
+
+.section-dark {
+  max-width: none;
+  padding-right: max(28px, calc((100vw - var(--max-width)) / 2));
+  padding-left: max(28px, calc((100vw - var(--max-width)) / 2));
+  color: var(--white);
+  background: var(--ink);
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.service-card img {
+  height: 310px;
+  object-fit: cover;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.gallery figure {
+  margin: 0;
+}
+
+.gallery img {
+  height: 360px;
+  object-fit: cover;
+}
+
+.gallery figcaption {
+  padding-top: 10px;
+  color: #d7cbc1;
+  font-family: Arial, sans-serif;
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 760px) {
+  .hero {
+    display: block;
+    padding-top: 50px;
+  }
+
+  .hero > img {
+    height: 420px;
+    margin-top: 50px;
+  }
+
+  .service-grid,
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery img {
+    height: 420px;
+  }
+
+  .section {
+    padding-top: 70px;
+    padding-bottom: 70px;
+  }
+}
