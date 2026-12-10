@@ -4,27 +4,27 @@
 
   <div class="gallery">
     <figure>
-      <img src="images/portrait-1.jpg" alt="Portrait photographed by Kayla">
+      <img src="images/engagement-5.jpg" alt="Portrait photographed by Kayla">
       <figcaption>Portraits</figcaption>
     </figure>
 
     <figure>
-      <img src="images/wedding-1.jpg" alt="Wedding photography">
+      <img src="images/engagement-1.jpg" alt="Wedding photography">
       <figcaption>Weddings</figcaption>
     </figure>
 
     <figure>
-      <img src="images/landscape-1.jpg" alt="Landscape photography">
+      <img src="images/landscape-4.jpg" alt="Landscape photography">
       <figcaption>Places</figcaption>
     </figure>
 
     <figure>
-      <img src="images/details-1.jpg" alt="Photography details and still life">
+      <img src="images/wildlife-3-1.jpg" alt="Photography details and still life">
       <figcaption>Details</figcaption>
     </figure>
 
     <figure>
-      <img src="images/family-1.jpg" alt="Family photography">
+      <img src="images/landscape-3.jpg" alt="Family photography">
       <figcaption>Family</figcaption>
     </figure>
 
