@@ -1,0 +1,36 @@
+<section id="portfolio" class="section section-dark">
+  <p class="eyebrow">Portfolio</p>
+  <h2>A small selection of recent work</h2>
+
+  <div class="gallery">
+    <figure>
+      <img src="images/portrait-1.jpg" alt="Portrait photographed by Kayla">
+      <figcaption>Portraits</figcaption>
+    </figure>
+
+    <figure>
+      <img src="images/wedding-1.jpg" alt="Wedding photography">
+      <figcaption>Weddings</figcaption>
+    </figure>
+
+    <figure>
+      <img src="images/landscape-1.jpg" alt="Landscape photography">
+      <figcaption>Places</figcaption>
+    </figure>
+
+    <figure>
+      <img src="images/details-1.jpg" alt="Photography details and still life">
+      <figcaption>Details</figcaption>
+    </figure>
+
+    <figure>
+      <img src="images/family-1.jpg" alt="Family photography">
+      <figcaption>Family</figcaption>
+    </figure>
+
+    <figure>
+      <img src="images/wildlife-1.jpg" alt="Wildlife photography">
+      <figcaption>Wildlife</figcaption>
+    </figure>
+  </div>
+</section>
